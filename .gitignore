@@ -1,0 +1,7 @@
+.idea/
+
+bazel-bazel-pycharm-import-suggestions-issue
+bazel-bin
+bazel-out
+bazel-testlogs
+

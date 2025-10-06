@@ -1,0 +1,2 @@
+class MainDependency(BaseModel):
+    pass
